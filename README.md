@@ -11,7 +11,7 @@
 </table>
 
 <p align="center">
-  <img src="media/morphgram.png" width="100%" alt="MorphGram — неофициальный клиент Telegram для Windows x64. Playerock CDX V1.0">
+  <img src="media/morphgram.png" width="100%" alt="MorphGram V1.0 — неофициальный клиент Telegram для Windows x64">
 </p>
 
 <p align="center">
@@ -20,13 +20,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe"><img src="media/setup.png" width="238" alt="Скачать установщик MorphGram 1.0 для Windows x64, EXE"></a>
+  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe"><img src="media/setup.png" width="238" alt="Скачать установщик MorphGram V1.0 для Windows x64, EXE"></a>
   &nbsp;
-  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip"><img src="media/portable.png" width="238" alt="Скачать MorphGram 1.0 Portable для Windows x64, ZIP"></a>
+  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip"><img src="media/portable.png" width="238" alt="Скачать MorphGram V1.0 Portable для Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/forsist/MorhpGram/releases/tag/v1.0">Описание выпуска</a> &nbsp; · &nbsp;
+  <a href="#gallery">Галерея</a> &nbsp; · &nbsp;
   <a href="#start">Первый запуск</a> &nbsp; · &nbsp;
   <a href="#personal">Оформление</a> &nbsp; · &nbsp;
   <a href="#help">Частые вопросы</a>
@@ -43,8 +44,55 @@
   <br><sub>Деморежим · Все имена и сообщения вымышлены</sub>
 </p>
 
+<a id="gallery"></a>
+## Галерея оформления
+
+Один и тот же клиент можно настроить по-разному. Сравните, сколько места остаётся для обоев в каждом макете. Нажмите на снимок, чтобы рассмотреть детали.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="media/twilight.jpg"><img src="media/twilight.jpg" width="100%" alt="Закат над горным озером, классический список чатов и нижняя панель навигации"></a>
+      <br><strong>Сумерки</strong><br><sub>Горное озеро · Классический список</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="media/sakura.jpg"><img src="media/sakura.jpg" width="100%" alt="Солнечная бухта и падающие лепестки сакуры в компактном макете"></a>
+      <br><strong>Сакура</strong><br><sub>Цветущая бухта · Макет «Мини»</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="media/kurumi.jpg"><img src="media/kurumi.jpg" width="100%" alt="Обои «Куруми» с красным акцентом и полупрозрачными карточками диалогов"></a>
+      <br><strong>Куруми</strong><br><sub>Красный акцент · Карточки чатов</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="media/umbrella.jpg"><img src="media/umbrella.jpg" width="100%" alt="Девушка под прозрачным зонтом, капли дождя и ряд закреплённых контактов"></a>
+      <br><strong>Под зонтом</strong><br><sub>Дождь · Закреплённые контакты</sub>
+    </td>
+  </tr>
+</table>
+
+### «Лунный снег» в режиме ASCII
+
+Портрет, облака и свет луны складываются из отдельных символов. В режиме «Живой ASCII» они движутся, а поверх рисунка медленно падает снег.
+
+[![«Лунный снег» в цветном режиме ASCII с открытым чатом](media/moonlit-snow.png)](media/moonlit-snow.png)
+
+Чтобы повторить этот вид, откройте **Оформление → Эффекты**, выберите «Лунный снег» и включите **Живой ASCII**. Для источника выберите «Мои обои», для алфавита — ASCII. На снимке высота символа составляет 10 пикселей, яркость кода — 185%.
+
+<p align="center">
+  <a href="media/moonlit-preview.png">Посмотреть фон без чатов</a> &nbsp; · &nbsp;
+  <a href="media/ascii-controls.png">Открыть настройки ASCII</a>
+</p>
+
+### Панель эффектов
+
+На фоне «Зимний экспресс» выбран **Снег**. Справа можно поменять его на дождь, лепестки или светлячков, отрегулировать количество частиц, их скорость и яркость. Выберите «За сообщениями», чтобы текст оставался на первом плане.
+
+[![Открытая панель «Эффекты» с выбором слоя и настройками снега на фоне «Зимний экспресс»](media/effects.jpg)](media/effects.jpg)
+
 <details>
-<summary><strong>Посмотреть тот же чат с другими обоями и классическим списком</strong></summary>
+<summary><strong>Ещё один вариант оформления · Токио ночью</strong></summary>
 
 ![Фиолетовая тема «Полночь» с обоями «Токио · JDM» и классическим списком чатов](media/tokyo.png)
 
@@ -138,7 +186,7 @@ Get-FileHash .\MorphGram-1.0-Portable-x64.zip -Algorithm SHA256
 </details>
 
 <details>
-<summary><strong>Какие ограничения есть в версии 1.0?</strong></summary>
+<summary><strong>Какие ограничения есть в MorphGram V1.0?</strong></summary>
 
 Это экспериментальный сторонний клиент. Для регистрации нового аккаунта, звонков, секретных чатов и одноразового контента используйте официальный Telegram. В этой версии размер отправляемого вложения ограничен 48 МБ на файл, встроенный просмотр медиа — 32 МБ.
 
