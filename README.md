@@ -1,183 +1,187 @@
+<p align="center">
+  <strong>English</strong> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a>
+</p>
+
 <table align="center">
   <tr>
     <td align="center">
-      <strong>О разработчике</strong><br>
-      MorphGram разрабатывает <a href="https://github.com/forsist"><strong>forsist</strong></a>. По вопросам, идеям и ошибкам можно написать напрямую.<br><br>
+      <strong>About the developer</strong><br>
+      <a href="https://github.com/forsist"><strong>forsist</strong></a> develops MorphGram. Get in touch directly with questions, suggestions or bug reports.<br><br>
       <a href="https://t.me/xxxhug0"><strong>Telegram · @xxxhug0</strong></a> &nbsp; · &nbsp;
       Discord · <code>forsist</code> &nbsp; · &nbsp;
-      <a href="https://t.me/Morphcustom"><strong>Канал проекта · @Morphcustom</strong></a>
+      <a href="https://t.me/Morphcustom"><strong>Project channel · @Morphcustom</strong></a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="media/morphgram.png" width="100%" alt="MorphGram V1.0 — неофициальный клиент Telegram для Windows x64">
+  <img src="media/morphgram-en.png" width="100%" alt="MorphGram V1.0 — Unofficial Telegram client for Windows x64">
 </p>
 
 <p align="center">
-  <strong>Настройте Telegram под свой рабочий стол</strong><br>
-  Выберите, где будут чаты, какие виджеты останутся под рукой и как будет выглядеть каждая переписка.
+  <strong>Make Telegram fit your desktop</strong><br>
+  Choose how to arrange your chats, which widgets to keep close and what each conversation looks like.
 </p>
 
 <p align="center">
-  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe"><img src="media/setup.png" width="238" alt="Скачать установщик MorphGram V1.0 для Windows x64, EXE"></a>
+  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe"><img src="media/setup-en.png" width="238" alt="Download the MorphGram V1.0 installer for Windows x64, EXE"></a>
   &nbsp;
-  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip"><img src="media/portable.png" width="238" alt="Скачать MorphGram V1.0 Portable для Windows x64, ZIP"></a>
+  <a href="https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip"><img src="media/portable.png" width="238" alt="Download MorphGram V1.0 Portable for Windows x64, ZIP"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/forsist/MorhpGram/releases/tag/v1.0">Описание выпуска</a> &nbsp; · &nbsp;
-  <a href="#gallery">Галерея</a> &nbsp; · &nbsp;
-  <a href="#start">Первый запуск</a> &nbsp; · &nbsp;
-  <a href="#personal">Оформление</a> &nbsp; · &nbsp;
-  <a href="#help">Частые вопросы</a>
+  <a href="https://github.com/forsist/MorhpGram/releases/tag/v1.0">Release notes</a> &nbsp; · &nbsp;
+  <a href="#gallery">Gallery</a> &nbsp; · &nbsp;
+  <a href="#start">Get started</a> &nbsp; · &nbsp;
+  <a href="#personal">Customize</a> &nbsp; · &nbsp;
+  <a href="#help">FAQ</a>
 </p>
 
-## Знакомство с MorphGram
+## Meet MorphGram
 
-В первый раз MorphGram открывается в чёрно-белой теме «Цифровой дождь». За окнами медленно движутся строки белых символов. Когда вы скрываете приложение, анимация останавливается. На рабочем столе изначально нет виджетов. Что добавить и где разместить, решаете вы.
+MorphGram opens in **Digital Rain**. White characters drift across a black background and pause when you hide the window. Your desktop starts with no widgets, so you can choose what belongs there.
 
-Для работы можно собрать компактный список чатов с папками проектов. Для личных переписок — выбрать фотографию на фон, поставить часы у края окна и оставить больше места под сообщения. Сохраните оба варианта в «Моих пресетах», чтобы переключаться между ними одним нажатием.
+For work, try a compact chat list with a folder for each project. For personal chats, set a favorite photo as your wallpaper, tuck a clock into the corner and leave more room for messages. Save both layouts in **My presets** and switch between them with one click.
 
 <p align="center">
-  <img src="media/workspace.png" width="100%" alt="Тема «Цифровой дождь» с папками Friends и Work и демонстрационной перепиской о путешествии">
-  <br><sub>Деморежим · Все имена и сообщения вымышлены</sub>
+  <img src="media/workspace.png" width="100%" alt="Digital Rain with Friends and Work folders and a demo chat about travel">
+  <br><sub>Demo mode · All names and messages are fictional</sub>
 </p>
 
 <a id="gallery"></a>
-## Галерея оформления
+## Theme gallery
 
-Один и тот же клиент можно настроить по-разному. Сравните, сколько места остаётся для обоев в каждом макете. Нажмите на снимок, чтобы рассмотреть детали.
+See how much of the wallpaper stays visible as you switch between lists, cards and pinned contacts. Select a screenshot for a closer look.
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="media/twilight.jpg"><img src="media/twilight.jpg" width="100%" alt="Закат над горным озером, классический список чатов и нижняя панель навигации"></a>
-      <br><strong>Сумерки</strong><br><sub>Горное озеро · Классический список</sub>
+      <a href="media/twilight.jpg"><img src="media/twilight.jpg" width="100%" alt="Sunset over a mountain lake with a classic chat list and bottom navigation"></a>
+      <br><strong>Twilight</strong><br><sub>Mountain lake · Classic list</sub>
     </td>
     <td width="50%" align="center">
-      <a href="media/sakura.jpg"><img src="media/sakura.jpg" width="100%" alt="Солнечная бухта и падающие лепестки сакуры в компактном макете"></a>
-      <br><strong>Сакура</strong><br><sub>Цветущая бухта · Макет «Мини»</sub>
+      <a href="media/sakura.jpg"><img src="media/sakura.jpg" width="100%" alt="Sunlit bay and falling cherry blossoms in the Mini layout"></a>
+      <br><strong>Sakura</strong><br><sub>Cherry blossoms by the bay · Mini layout</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="media/kurumi.jpg"><img src="media/kurumi.jpg" width="100%" alt="Обои «Куруми» с красным акцентом и полупрозрачными карточками диалогов"></a>
-      <br><strong>Куруми</strong><br><sub>Красный акцент · Карточки чатов</sub>
+      <a href="media/kurumi.jpg"><img src="media/kurumi.jpg" width="100%" alt="Kurumi wallpaper with red accents and translucent chat cards"></a>
+      <br><strong>Kurumi</strong><br><sub>Red accents · Chat cards</sub>
     </td>
     <td width="50%" align="center">
-      <a href="media/umbrella.jpg"><img src="media/umbrella.jpg" width="100%" alt="Девушка под прозрачным зонтом, капли дождя и ряд закреплённых контактов"></a>
-      <br><strong>Под зонтом</strong><br><sub>Дождь · Закреплённые контакты</sub>
+      <a href="media/umbrella.jpg"><img src="media/umbrella.jpg" width="100%" alt="A girl under a clear umbrella, falling rain and a row of pinned contacts"></a>
+      <br><strong>Under the Umbrella</strong><br><sub>Rain · Pinned contacts</sub>
     </td>
   </tr>
 </table>
 
-### «Лунный снег» в режиме ASCII
+### Moonlit Snow in ASCII
 
-Портрет, облака и свет луны складываются из отдельных символов. В режиме «Живой ASCII» они движутся, а поверх рисунка медленно падает снег.
+Look closely at the portrait, the clouds and the moonlight. Each is made up of individual characters. **Live ASCII** sets them in motion as snow drifts across the scene.
 
-[![«Лунный снег» в цветном режиме ASCII с открытым чатом](media/moonlit-snow.png)](media/moonlit-snow.png)
+[![Moonlit Snow in full-color ASCII with a chat open](media/moonlit-snow.png)](media/moonlit-snow.png)
 
-Чтобы повторить этот вид, откройте **Оформление → Эффекты**, выберите «Лунный снег» и включите **Живой ASCII**. Для источника выберите «Мои обои», для алфавита — ASCII. На снимке высота символа составляет 10 пикселей, яркость кода — 185%.
+To recreate this look, open **Appearance → Effects**, choose **Moonlit Snow** and turn on **Live ASCII**. Set the source to **My wallpaper** and the alphabet to **ASCII**. The screenshot uses a character height of 10 px and a code brightness of 185%.
 
 <p align="center">
-  <a href="media/moonlit-preview.png">Посмотреть фон без чатов</a> &nbsp; · &nbsp;
-  <a href="media/ascii-controls.png">Открыть настройки ASCII</a>
+  <a href="media/moonlit-preview.png">View the wallpaper without chats</a> &nbsp; · &nbsp;
+  <a href="media/ascii-controls.png">See the ASCII settings</a>
 </p>
 
-### Панель эффектов
+### Effects panel
 
-На фоне «Зимний экспресс» выбран **Снег**. Справа можно поменять его на дождь, лепестки или светлячков, отрегулировать количество частиц, их скорость и яркость. Выберите «За сообщениями», чтобы текст оставался на первом плане.
+Here, **Snow** falls over the **Winter Express** wallpaper. Use the panel on the right to try rain, petals or fireflies and adjust the number, speed and brightness of the particles. Choose **Behind messages** to keep the text easy to read.
 
-[![Открытая панель «Эффекты» с выбором слоя и настройками снега на фоне «Зимний экспресс»](media/effects.jpg)](media/effects.jpg)
+[![Effects panel with layer controls and snow settings over Winter Express](media/effects.jpg)](media/effects.jpg)
 
 <details>
-<summary><strong>Ещё один вариант оформления · Токио ночью</strong></summary>
+<summary><strong>Another layout · Tokyo at night</strong></summary>
 
-![Фиолетовая тема «Полночь» с обоями «Токио · JDM» и классическим списком чатов](media/tokyo.png)
+![Midnight theme with a purple accent, Tokyo JDM wallpaper and a classic chat list](media/tokyo.png)
 
 </details>
 
 <a id="start"></a>
-## Первый запуск
+## Get started
 
-**Выберите одну сборку.** Обе работают на 64-разрядной Windows. Внутри один и тот же клиент с поддержкой обновлений.
+**Choose one download.** Both editions run on 64-bit Windows and include the same client and updater.
 
-| | [Установщик · EXE](https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe) | [Portable · ZIP](https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip) |
+| | [Installer · EXE](https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Setup-x64.exe) | [Portable · ZIP](https://github.com/forsist/MorhpGram/releases/download/v1.0/MorphGram-1.0-Portable-x64.zip) |
 | --- | --- | --- |
-| Когда выбрать | Для постоянной работы на своём ПК | Для запуска из отдельной папки |
-| Первый шаг | Откройте EXE, выберите язык, папку и ярлыки | Распакуйте весь ZIP в папку с правом записи и откройте `MorphGram.exe` |
-| Где хранится профиль | В `AppData` вашей учётной записи Windows | В папке `Data` рядом с программой |
+| Best for | Everyday use on your PC | Running from a self-contained folder |
+| First steps | Run the EXE and choose your language, installation folder and shortcuts | Extract the entire ZIP to a folder you can write to, then run `MorphGram.exe` |
+| Profile location | Your Windows account’s `AppData` folder | The `Data` folder next to `MorphGram.exe` |
 
 > [!NOTE]
-> **Уже пользуетесь MorphGram V1.0?** Создание каналов и исправленный вход по QR-коду появились в том же выпуске. Апдейтер ищет версии с большим номером, поэтому скачайте свою сборку ещё раз и выйдите из MorphGram через трей.
+> **Already using MorphGram V1.0?** We added channel creation and fixed QR sign-in in this same release. The updater looks for a higher version number, so download your edition again and quit MorphGram from the system tray.
 >
-> - **EXE** — выберите в установщике прежнюю папку.
-> - **Portable** — сделайте резервную копию `Data`. Замените файлы программы файлами из ZIP, оставив `Data` рядом с `MorphGram.exe`.
+> - **Installer** — select your existing installation folder.
+> - **Portable** — back up `Data`, then replace the program files with those from the ZIP. Keep `Data` next to `MorphGram.exe`.
 
-**Хотите сначала осмотреться?** На экране входа нажмите «Открыть деморежим». Попробуйте поменять тему, разложить чаты по папкам и отправить пробное сообщение. Переписка останется внутри демонстрации и исчезнет после перезапуска.
+**Want to look around first?** Select **Open demo mode** on the sign-in screen. Try a theme, organize chats into folders or send a test message. Demo messages stay local and disappear when you restart the app.
 
-**Готовы подключить аккаунт?** Войдите по номеру телефона или QR-коду. На телефоне откройте Telegram → «Настройки» → «Устройства» → «Подключить устройство» и отсканируйте код с экрана компьютера. Если код не появится за 15 секунд, проверьте соединение и повторите запрос. При двухэтапной аутентификации понадобится ваш пароль.
+**Ready to sign in?** Use your phone number or a QR code. On your phone, open **Telegram → Settings → Devices → Link Desktop Device** and scan the code on your computer. If the code doesn’t appear within 15 seconds, check your connection and try again. If you use two-step verification, you’ll also need your password.
 
 > [!IMPORTANT]
-> В папке профиля хранятся данные сеанса. Не передавайте её другим людям и не прикладывайте к отчётам об ошибках. При переносе Portable на другой компьютер или в другую учётную запись Windows может потребоваться повторный вход.
+> Your profile folder contains session data. Keep it private and leave it out of bug reports. If you move Portable to another computer or Windows account, you may need to sign in again.
 
 <a id="personal"></a>
-## Оформление под себя
+## Customize your workspace
 
-### Соберите свой первый пресет
+### Create your first preset
 
-1. **Начните с макета.** Нажмите на палитру. Попробуйте классический список, карточки или папки. Потяните за границу списка, чтобы оставить больше места переписке.
-2. **Подберите фон.** Откройте «Оформление» → «Стиль» → «Все обои». Выберите фон для всего приложения или отдельного чата. Отрегулируйте масштаб и прозрачность панелей.
-3. **Добавьте нужное.** Кнопка «+» у названия MorphGram открывает выбор виджетов. В режиме «Настроить виджеты» потяните за заголовок и отпустите его там, где появилась рамка.
-4. **Сохраните результат.** Нажмите «Сохранить пресет» и дайте ему имя. В «Моих пресетах» можно вернуться к сохранённому варианту или экспортировать его в JSON.
+1. **Pick a layout.** Click the palette icon and try the classic list, cards or folders. Drag the edge of the chat list to give conversations more room.
+2. **Choose a background.** Open **Appearance → Style → All wallpapers**. Set a wallpaper for the whole app or for one chat, then adjust the zoom and panel opacity.
+3. **Add widgets.** Click **+** next to MorphGram to see the available widgets. In **Customize widgets**, drag a widget by its title and drop it where the outline appears.
+4. **Save your layout.** Select **Save preset** and give it a name. Open **My presets** to apply it again or export it as JSON.
 
-### Что есть в переписке
+### Chats and channels
 
-**Свой канал.** Нажмите на рупор в боковой панели или выберите «Создать канал» в меню с карандашом. Введите название и при желании добавьте описание. По умолчанию канал закрытый. Чтобы читатели могли найти его через поиск Telegram, включите «Публичный канал» и укажите свободный адрес вида `t.me/my_channel`.
+**Create a channel.** Click the megaphone in the sidebar or choose **Create channel** from the pencil menu. Enter a name and an optional description. Channels start private. To let people find yours in Telegram search, select **Public channel** and choose an available address such as `t.me/my_channel`.
 
-| Раздел | Что можно сделать |
+| Feature | What you can do |
 | --- | --- |
-| **Эмодзи** | Искать обычные и кастомные эмодзи вместе. Открыть набор по значку внизу панели. Правой кнопкой мыши выбрать оттенок кожи для поддерживаемых эмодзи. |
-| **Стикеры** | Вернуться к недавним, добавить стикер в избранное или открыть весь набор прямо из сообщения. |
-| **GIF** | Открыть сохранённые анимации, найти новые через GIF-бота Telegram или сохранить GIF из переписки. |
-| **Сообщения** | Ответить с цитатой, отправить сообщение без звука или запланировать отправку. |
-| **Поиск** | Найти сообщение, перейти к нужному дню или посмотреть материалы чата по категориям. |
+| **Emoji** | Search standard and custom emoji together. Select a pack at the bottom of the panel or right-click a supported emoji to choose a skin tone. |
+| **Stickers** | Reuse recent stickers, add favorites or open a full pack from a message. |
+| **GIFs** | Browse saved GIFs, search with Telegram’s GIF bot or save a GIF from a chat. |
+| **Messages** | Quote a passage in a reply, send silently or schedule a message. |
+| **Search** | Find a message, jump to a date or browse shared content by category. |
 
-Доступ к отдельным наборам и действиям зависит от подписки Telegram и разрешений чата.
+Some packs and actions depend on your Telegram subscription and chat permissions.
 
 <a id="help"></a>
-## Частые вопросы
+## Frequently asked questions
 
 <details>
-<summary><strong>Как обновиться и сохранить настройки?</strong></summary>
+<summary><strong>How do I update without losing my settings?</strong></summary>
 
-При запуске MorphGram проверяет [выпуски на GitHub](https://github.com/forsist/MorhpGram/releases). Для ручной проверки откройте «Настройки» → «Расширенные настройки» → «Проверить обновления». Эта кнопка есть и на экране входа.
+MorphGram checks [GitHub Releases](https://github.com/forsist/MorhpGram/releases) at startup. To check manually, go to **Settings → Advanced settings → Check for updates**. You can also check from the sign-in screen.
 
-Когда появится новая версия, нажмите «Скачать», затем «Обновить и перезапустить». В режиме Portable клиент обновится в своей папке. Файл `MorphGram-update.json` нужен самому приложению, скачивать его вручную не требуется.
+When a new version is available, choose **Download**, then **Update and restart**. Portable updates in its own folder. MorphGram fetches `MorphGram-update.json` automatically.
 
-Если вы обновляете старую установленную версию вручную, сначала выберите «Выйти» в меню значка в трее и укажите прежнюю папку в установщике. При ручном обновлении Portable сохраните папку `Data`.
+For a manual update, quit MorphGram from the system tray and point the installer to your existing folder. If you use Portable, keep your `Data` folder.
 
 </details>
 
 <details>
-<summary><strong>Что делать, если Telegram не подключается?</strong></summary>
+<summary><strong>What if Telegram won’t connect?</strong></summary>
 
-По умолчанию MorphGram подключается напрямую. Если у вас есть свой прокси, откройте «Прокси» на экране входа или в настройках. Поддерживаются MTProto, SOCKS5 и HTTP CONNECT. Введите параметры сервера или вставьте ссылку Telegram и проверьте соединение.
-
-</details>
-
-<details>
-<summary><strong>Нужно ли устанавливать Telegram Desktop или библиотеки?</strong></summary>
-
-MorphGram работает самостоятельно. В сборку входят Electron, TDLib и FFmpeg. Если Windows сообщает об ошибке загрузки `tdjson.dll`, проверьте наличие [Microsoft Visual C++ Redistributable x64](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+MorphGram connects directly by default. To use your own proxy, open **Proxy** on the sign-in screen or in Settings. Enter the server details or paste a Telegram proxy link, then test the connection. MorphGram supports MTProto, SOCKS5 and HTTP CONNECT.
 
 </details>
 
 <details>
-<summary><strong>Как проверить скачанный файл?</strong></summary>
+<summary><strong>Do I need Telegram Desktop or any extra libraries?</strong></summary>
 
-Откройте PowerShell в папке загрузок и выполните команду для выбранного файла.
+MorphGram runs independently and includes Electron, TDLib and FFmpeg. If Windows can’t load `tdjson.dll`, check that the [Microsoft Visual C++ Redistributable for x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) is installed.
+
+</details>
+
+<details>
+<summary><strong>How can I verify a download?</strong></summary>
+
+Open PowerShell in your downloads folder and run the command for your file.
 
 ```powershell
 Get-FileHash .\MorphGram-1.0-Setup-x64.exe -Algorithm SHA256
@@ -187,25 +191,25 @@ Get-FileHash .\MorphGram-1.0-Setup-x64.exe -Algorithm SHA256
 Get-FileHash .\MorphGram-1.0-Portable-x64.zip -Algorithm SHA256
 ```
 
-Сравните полученное значение с соответствующей строкой в [SHA256SUMS.txt](https://github.com/forsist/MorhpGram/releases/download/v1.0/SHA256SUMS.txt). Если значения различаются, не запускайте файл.
+Compare the result with the matching entry in [SHA256SUMS.txt](https://github.com/forsist/MorhpGram/releases/download/v1.0/SHA256SUMS.txt). If the values differ, do not run the file.
 
-У EXE нет подписи Windows Authenticode. При обновлении через приложение MorphGram проверяет подпись Ed25519 манифеста выпуска и сверяет SHA-256 установщика.
+The EXE has no Windows Authenticode signature. For in-app updates, MorphGram verifies the Ed25519 signature on the release manifest and checks the installer’s SHA-256 hash.
 
 </details>
 
 <details>
-<summary><strong>Какие ограничения есть в MorphGram V1.0?</strong></summary>
+<summary><strong>What are the limits of MorphGram V1.0?</strong></summary>
 
-Это экспериментальный сторонний клиент. Для регистрации нового аккаунта, звонков, секретных чатов и одноразового контента используйте официальный Telegram. В этой версии размер отправляемого вложения ограничен 48 МБ на файл, встроенный просмотр медиа — 32 МБ.
+MorphGram is an experimental third-party client. Use the official Telegram app to register an account, make calls, start secret chats or open view-once content. This version supports uploads up to 48 MB per file and in-app media previews up to 32 MB.
 
-В репозитории размещены описание проекта и готовые сборки. Автоматические архивы GitHub с пометкой `Source code` содержат файлы этой страницы. Для запуска выберите EXE или Portable выше.
+This repository hosts the documentation and downloadable builds. GitHub’s automatic `Source code` archives contain the files for this page. To run MorphGram, choose the installer or Portable ZIP above.
 
 </details>
 
-## Обратная связь
+## Get in touch
 
-Если что-то пошло не так, напишите, какую сборку вы используете, укажите версию Windows и опишите шаги, после которых появилась ошибка. Перед отправкой скриншота скройте номера телефонов, личные сообщения и коды входа.
+When reporting a problem, include your MorphGram edition, Windows version and the steps that led to the issue. Hide phone numbers, private messages and sign-in codes before sharing a screenshot.
 
-**Telegram** [@xxxhug0](https://t.me/xxxhug0) &nbsp; · &nbsp; **Discord** forsist &nbsp; · &nbsp; **Канал проекта** [@Morphcustom](https://t.me/Morphcustom)
+**Telegram** [@xxxhug0](https://t.me/xxxhug0) &nbsp; · &nbsp; **Discord** forsist &nbsp; · &nbsp; **Project channel** [@Morphcustom](https://t.me/Morphcustom)
 
-<sub>MorphGram — независимый проект. Он не связан с Telegram Messenger LLP. Подписка на канал проекта добровольная.</sub>
+<sub>MorphGram is an independent project with no affiliation to Telegram Messenger LLP. Joining the project channel is optional.</sub>
